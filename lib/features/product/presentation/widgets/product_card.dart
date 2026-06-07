@@ -44,11 +44,11 @@ class ProductCard extends StatelessWidget {
                   ),
                   child: CachedNetworkImage(
                     imageUrl: product.image,
-                    height: 120, // ✅
+                    height: 120,
                     width: double.infinity,
                     fit: BoxFit.cover,
                     placeholder: (context, url) => Container(
-                      height: 120, // ✅
+                      height: 120,
                       color: AppColors.lightCard,
                       child: const Center(
                         child: CircularProgressIndicator(
@@ -58,7 +58,7 @@ class ProductCard extends StatelessWidget {
                       ),
                     ),
                     errorWidget: (context, url, error) => Container(
-                      height: 120, // ✅
+                      height: 120,
                       color: AppColors.lightCard,
                       child: const Icon(
                         Icons.image_not_supported,

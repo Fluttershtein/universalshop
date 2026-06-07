@@ -339,8 +339,8 @@ class _SettingsView extends StatelessWidget {
           ? const Icon(Icons.check, color: AppColors.primary)
           : null,
       onTap: () {
-        bloc.add(ChangeLanguageEvent(language: language)); // ✅
-        AppLocale.changeLocale(language); // ✅ real til o'zgarishi
+        bloc.add(ChangeLanguageEvent(language: language));
+        AppLocale.changeLocale(language);
         Navigator.pop(context);
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(

@@ -39,9 +39,9 @@ class MyApp extends StatelessWidget {
             themeMode: ThemeMode.light,
             locale: locale,
             localizationsDelegates: const [
-              GlobalMaterialLocalizations.delegate,   // ✅
-              GlobalWidgetsLocalizations.delegate,    // ✅
-              GlobalCupertinoLocalizations.delegate,  // ✅
+              GlobalMaterialLocalizations.delegate,
+              GlobalWidgetsLocalizations.delegate,
+              GlobalCupertinoLocalizations.delegate,
             ],
             supportedLocales: const [
               Locale('en'),

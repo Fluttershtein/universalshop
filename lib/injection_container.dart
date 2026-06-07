@@ -50,7 +50,7 @@ Future<void> init() async {
         () => ProductBloc(
       getAllProducts: sl(),
       getProductsByCategory: sl(),
-      repository: sl(), // ✅ qo'shildi
+      repository: sl(),
     ),
   );
 

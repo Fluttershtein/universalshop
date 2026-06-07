@@ -120,7 +120,7 @@ class _HomeView extends StatelessWidget {
         margin: const EdgeInsets.symmetric(horizontal: 20),
         padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
         decoration: BoxDecoration(
-          color: AppColors.lightCard, // ✅
+          color: AppColors.lightCard,
           borderRadius: BorderRadius.circular(12),
         ),
         child: Row(

@@ -273,7 +273,6 @@ class _ProductDetailViewState extends State<_ProductDetailView> {
                           ),
                         ),
                         const SizedBox(width: 16),
-                        // ✅ Savatcha tugmasi tuzatildi
                         GestureDetector(
                           onTap: () {
                             context.read<CartBloc>().add(

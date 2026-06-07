@@ -56,7 +56,7 @@ class CartPage extends StatelessWidget {
               if (state.items.isEmpty) return const SizedBox.shrink();
               return IconButton(
                 onPressed: () {
-                  final bloc = context.read<CartBloc>(); // ✅
+                  final bloc = context.read<CartBloc>();
                   showDialog(
                     context: context,
                     builder: (dialogContext) => AlertDialog(
@@ -66,13 +66,13 @@ class CartPage extends StatelessWidget {
                       ),
                       actions: [
                         TextButton(
-                          onPressed: () => Navigator.pop(dialogContext), // ✅
+                          onPressed: () => Navigator.pop(dialogContext),
                           child: const Text('Cancel'),
                         ),
                         TextButton(
                           onPressed: () {
-                            Navigator.pop(dialogContext); // ✅
-                            bloc.add(const ClearCartEvent()); // ✅
+                            Navigator.pop(dialogContext);
+                            bloc.add(const ClearCartEvent());
                           },
                           child: const Text(
                             'Clear',

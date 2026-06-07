@@ -61,7 +61,7 @@ class AppRouter {
           GoRoute(
             path: profile,
             pageBuilder: (context, state) => const NoTransitionPage(
-              child: ProfilePage(), // ✅ import mavjud
+              child: ProfilePage(),
             ),
           ),
         ],

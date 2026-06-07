@@ -146,7 +146,7 @@ class _FilterPageState extends State<FilterPage> {
               ],
             ),
             child: ElevatedButton(
-              onPressed: () => context.pop(), // ✅ SearchBloc olib tashlandi
+              onPressed: () => context.pop(),
               child: Text(
                 AppStrings.applyFilter,
                 style: AppTextStyles.buttonText,

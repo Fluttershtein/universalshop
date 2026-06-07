@@ -17,7 +17,7 @@ class ProductBloc extends Bloc<ProductEvent, ProductState> {
   }) : super(const ProductInitial()) {
     on<GetAllProductsEvent>(_onGetAllProducts);
     on<GetProductsByCategoryEvent>(_onGetProductsByCategory);
-    on<GetProductByIdEvent>(_onGetProductById); // ✅ qo'shildi
+    on<GetProductByIdEvent>(_onGetProductById);
   }
 
   Future<void> _onGetAllProducts(

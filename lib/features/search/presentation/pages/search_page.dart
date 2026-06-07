@@ -35,7 +35,7 @@ class _SearchView extends StatelessWidget {
         backgroundColor: AppColors.lightBg,
         elevation: 0,
         leading: GestureDetector(
-          onTap: () => context.go(AppRouter.home), // ✅ pop → go home
+          onTap: () => context.go(AppRouter.home),
           child: Container(
             margin: const EdgeInsets.all(8),
             decoration: BoxDecoration(

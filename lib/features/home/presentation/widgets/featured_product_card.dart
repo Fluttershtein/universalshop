@@ -81,7 +81,7 @@ class FeaturedProductCard extends StatelessWidget {
                       ),
                       child: const Icon(
                         Icons.favorite_border,
-                        color: AppColors.textGrey, // ✅ textLight → textGrey
+                        color: AppColors.textGrey,
                         size: 16,
                       ),
                     ),
@@ -97,7 +97,7 @@ class FeaturedProductCard extends StatelessWidget {
                   Text(
                     product.title,
                     style: AppTextStyles.bodyMedium.copyWith(
-                      color: AppColors.textDark, // ✅ textLight → textDark
+                      color: AppColors.textDark,
                     ),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,

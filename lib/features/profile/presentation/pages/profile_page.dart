@@ -104,7 +104,7 @@ class _ProfileView extends StatelessWidget {
     );
   }
 
-  // ─── Avatar ─────────────────────────────────────────
+
   Widget _buildAvatar(BuildContext context, ProfileState state) {
     return Column(
       children: [
@@ -167,7 +167,7 @@ class _ProfileView extends StatelessWidget {
     );
   }
 
-  // ─── Menu Item ──────────────────────────────────────
+
   Widget _buildMenuItem({
     required IconData icon,
     required String title,
@@ -206,7 +206,7 @@ class _ProfileView extends StatelessWidget {
     );
   }
 
-  // ─── Help Item ──────────────────────────────────────
+
   Widget _helpItem({
     required IconData icon,
     required String title,
@@ -246,7 +246,7 @@ class _ProfileView extends StatelessWidget {
     );
   }
 
-  // ─── Dialogs ────────────────────────────────────────
+
   void _showEditProfile(BuildContext context, ProfileState state) {
     final bloc = context.read<ProfileBloc>();
     final nameController = TextEditingController(text: state.name);
